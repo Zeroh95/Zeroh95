@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Zeroh95
+# 👋 ¡Hola! Soy Hector Ureta (Zeroh95)
 
 ## Desarrollador Full Stack JavaScript
 
